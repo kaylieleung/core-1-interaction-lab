@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>mince — issue 02, the time capsule issue</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pantry.css">
 </head>
 <body>
 
@@ -378,38 +379,123 @@
       </li>
       <li class="item">
         <a class="trigger" href="#p72">Inside a Korean-American-Iraqi-Australian pantry</a>
-        <article class="page" id="p72">
-          <div class="pair"><img src="pages/inside-a-korean-american-iraqi-australian-pantry/01.jpg" loading="lazy"><img src="pages/inside-a-korean-american-iraqi-australian-pantry/02.jpg" loading="lazy"></div>
-          <a class="prev" href="#p70"></a>
-          <a class="next" href="#p74"></a>
-          <span class="count">01–02/05</span>
-        </article>
-        <article class="page" id="p74">
-          <div class="pair"><img src="pages/inside-a-korean-american-iraqi-australian-pantry/03.jpg" loading="lazy"><img src="pages/inside-a-korean-american-iraqi-australian-pantry/04.jpg" loading="lazy"></div>
-          <a class="prev" href="#p72"></a>
-          <a class="next" href="#p76"></a>
-          <span class="count">03–04/05</span>
+        <article class="page pantry" id="p72">
+          <input type="radio" name="pantry-flag" id="hl-american" hidden>
+          <input type="radio" name="pantry-flag" id="hl-iraqi" hidden>
+          <input type="radio" name="pantry-flag" id="hl-korean" hidden>
+          <input type="radio" name="pantry-flag" id="hl-australian" hidden>
+          <div class="pantry-scroll">
+            <div class="arrows">
+              <a class="prev" href="#p70"></a>
+              <a class="next" href="#p76"></a>
+            </div>
+            <section class="hero">
+              <p class="byline">( BY HIND KARIM )</p>
+              <img class="basket" src="assets/pantry/basket-duotone.png" style="--x: 282; --y: 175; --w: 815; --r: 17deg;">
+              <img class="float" src="assets/pantry/i4.png" style="--x: -7; --y: 4; --w: 400; --r: 0deg; --d: 3.6s; --delay: -0.0s;">
+              <label class="flag" for="hl-american" style="--x: 436; --y: 52; --w: 163; --r: 8deg;"><img src="assets/pantry/flag-us.png"></label>
+              <label class="flag" for="hl-iraqi" style="--x: 300; --y: 266; --w: 175; --r: -7.6deg;"><img src="assets/pantry/flag-iraq.png"></label>
+              <label class="flag" for="hl-korean" style="--x: 940; --y: 857; --w: 190; --r: 6deg;"><img src="assets/pantry/flag-korea.png"></label>
+              <span class="word w-inside" style="--x: 468; --y: 473; --w: 319; --h: 81;"><img src="assets/pantry/word-inside.svg"></span>
+              <span class="word w-a" style="--x: 820; --y: 473; --w: 74; --h: 81;"><img src="assets/pantry/word-a.svg"></span>
+              <span class="word w-korean" style="--x: 188; --y: 603; --w: 412; --h: 81;"><img src="assets/pantry/word-korean.svg"></span>
+              <span class="word w-american" style="--x: 634; --y: 603; --w: 540; --h: 81;"><img src="assets/pantry/word-american.svg"></span>
+              <span class="word w-iraqi" style="--x: 204; --y: 733; --w: 279; --h: 81;"><img src="assets/pantry/word-iraqi.svg"></span>
+              <span class="word w-australian" style="--x: 517; --y: 733; --w: 641; --h: 81;"><img src="assets/pantry/word-australian.svg"></span>
+              <span class="word w-pantry" style="--x: 481; --y: 863; --w: 400; --h: 81;"><img src="assets/pantry/word-pantry.svg"></span>
+              <img class="float" src="assets/pantry/i5.png" style="--x: 1013; --y: 966; --w: 330; --r: 0deg; --d: 4.3s; --delay: -1.3s;">
+              <label class="flag" for="hl-australian" style="--x: 866; --y: 1065; --w: 180; --r: -13.3deg;"><img src="assets/pantry/flag-aus.png"></label>
+              <p class="bio">HIND KARIM IS A MELBOURNE/NARRM-BASED WRITER<br>AND EDUCATOR INTERESTED IN THE WAYS FOOD<br>CARRIES MEMORY, MOVEMENT AND BELONGING.<br>REGULARLY UPROOTED THROUGHOUT HER CHILDHOOD,<br>SHE’S DRAWN TO NARRATIVES THAT SIT BEYOND<br>NEATLY PACKAGED DIASPORIC ARCHETYPES.</p>
+            </section>
+            <section class="ingredients">
+              <p class="intro">An Australian food writer with Iraqi heritage [Hind] and a Korean-American chef [Jun] share a pantry. What’s left on the shelves tells the rest of the story - ingredients that crossed borders, survived generations and somehow ended up next to each other.</p>
+              <div class="item-group" style="--mx: -7; --my: 123; --mw: 283; --mh: 182; --cx: 5; --cy: 455; --cw: 640;">
+                <span class="oval" style="--x: 45; --y: 473; --w: 230; --h: 395; --r: -30deg;"></span>
+                <img class="float" src="assets/pantry/i1.png" style="--x: 24; --y: 506; --w: 254; --d: 5.0s; --delay: -2.6s;">
+                <details>
+                  <summary style="--x: 283; --y: 482;"><img class="num" src="assets/pantry/n1.png" style="--w: 22;"><span class="name" style="--gap: 27; --w: 216;"><img src="assets/pantry/name1.png"></span></summary>
+                  <p style="--x: 333; --y: 546;">INTRODUCED TO THE SWANA REGION<br>VIA ANCIENT TRADE NETWORKS,<br>TAMARIND’S VERSATILITY SPANS A<br>RANGE OF CUISINES. I ALWAYS HEAP<br>TABLESPOONS OF THIS INTO OUR<br>DOLMA (WE LIKE THEM EXTRA TANGY).</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 452; --my: 170; --mw: 262; --mh: 202; --cx: 60; --cy: 840; --cw: 580;">
+                <span class="oval" style="--x: 385; --y: 852; --w: 215; --h: 420; --r: -35deg;"></span>
+                <img class="float" src="assets/pantry/i2.png" style="--x: 399; --y: 842; --w: 189; --d: 5.7s; --delay: -3.9s;">
+                <details>
+                  <summary style="--x: 43; --y: 998;"><img class="num" src="assets/pantry/n2.png" style="--w: 24;"><span class="name" style="--gap: 37; --w: 153;"><img src="assets/pantry/name2.png"></span></summary>
+                  <p style="--x: 104; --y: 1088;">FOR SWEETNESS -<br>SLIPS INTO ALMOST<br>EVERYTHING WE COOK.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 163; --my: 307; --mw: 279; --mh: 160; --cx: 0; --cy: 1215; --cw: 660;">
+                <span class="oval" style="--x: 58; --y: 1198; --w: 215; --h: 395; --r: -30deg;"></span>
+                <img class="float" src="assets/pantry/i3.png" style="--x: 6; --y: 1256; --w: 332; --d: 4.2s; --delay: -1.2s;">
+                <details>
+                  <summary style="--x: 313; --y: 1312;"><img class="num" src="assets/pantry/n3.png" style="--w: 24;"><span class="name" style="--gap: 28; --w: 252;"><img src="assets/pantry/name3.png"></span></summary>
+                  <p style="--x: 365; --y: 1377;">AN IRANIAN STAPLE, THOUGH<br>A POPULAR DISH IN SOME<br>IRAQI HOUSEHOLDS, TOO. MY<br>BESTIE’S MUM PUT ME ON THE<br>PRE-CHOPPED VERSION, FOR<br>WHEN YOU’RE TOO SHORT ON<br>TIME TO CUT THE HERBS FRESH.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 13; --my: 510; --mw: 280; --mh: 175; --cx: 690; --cy: 20; --cw: 610;">
+                <span class="oval" style="--x: 728; --y: 27; --w: 220; --h: 370; --r: -30deg;"></span>
+                <img class="float" src="assets/pantry/i4.png" style="--x: 662; --y: 66; --w: 296; --d: 4.9s; --delay: -2.5s;">
+                <details>
+                  <summary style="--x: 973; --y: 88;"><img class="num" src="assets/pantry/n4.png" style="--w: 26;"><span class="name" style="--gap: 28; --w: 298;"><img src="assets/pantry/name4.png"></span></summary>
+                  <p style="--x: 1027; --y: 149;">EXPERIMENTING WITH DIFFERENT<br>MISO FLAVOUR PROFILES,<br>INSPIRED BY THE KITCHENS<br>JUN SPENT TIME IN.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 419; --my: 495; --mw: 284; --mh: 165; --cx: 700; --cy: 300; --cw: 636;">
+                <span class="oval" style="--x: 1100; --y: 280; --w: 220; --h: 400; --r: -40deg;"></span>
+                <img class="float" src="assets/pantry/i5.png" style="--x: 1086; --y: 292; --w: 250; --d: 5.6s; --delay: -3.8s;">
+                <details>
+                  <summary style="--x: 630; --y: 433;"><img class="num" src="assets/pantry/n5.png" style="--w: 23;"><span class="name" style="--gap: 27; --w: 92;"><img src="assets/pantry/name5.png"></span></summary>
+                  <p style="--x: 680; --y: 494;">FROM HYPER PANDA ON SYDNEY<br>ROAD. ALWAYS WITH SOME EXTRA<br>BISCUITS THROWN IN FREE OF<br>CHARGE FROM ALI, THE OWNER.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 218; --my: 672; --mw: 277; --mh: 168; --cx: 750; --cy: 655; --cw: 580;">
+                <span class="oval" style="--x: 770; --y: 650; --w: 220; --h: 380; --r: -35deg;"></span>
+                <img class="float" src="assets/pantry/i6.png" style="--x: 776; --y: 726; --w: 212; --d: 4.1s; --delay: -1.1s;">
+                <details>
+                  <summary style="--x: 1028; --y: 676;"><img class="num" src="assets/pantry/n6.png" style="--w: 23;"><span class="name" style="--gap: 21; --w: 160;"><img src="assets/pantry/name6.png"></span></summary>
+                  <p style="--x: 1073; --y: 737;">A SAVOURY-SWEET FERMENTED<br>CHILLI PASTE AND STAPLE IN<br>EVERY KOREAN HOUSEHOLD THAT<br>FINDS ITS WAY INTO EVERYTHING<br>FROM GLAZES AND STEWS TO<br>SPICY MAYOS AND PASTA.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 443; --my: 805; --mw: 272; --mh: 170; --cx: 700; --cy: 950; --cw: 636;">
+                <span class="oval" style="--x: 1090; --y: 945; --w: 220; --h: 380; --r: -30deg;"></span>
+                <img class="float" src="assets/pantry/i7.png" style="--x: 1062; --y: 952; --w: 274; --d: 4.8s; --delay: -2.4s;">
+                <details>
+                  <summary style="--x: 611; --y: 1143;"><img class="num" src="assets/pantry/n7.png" style="--w: 21;"><span class="name" style="--gap: 29; --w: 251;"><img src="assets/pantry/name7.png"></span></summary>
+                  <p style="--x: 661; --y: 1203;">THE ONE WE ALWAYS REACH FOR<br>- FOUND AT KT MART.</p>
+                </details>
+              </div>
+              <div class="item-group" style="--mx: 30; --my: 875; --mw: 262; --mh: 118; --cx: 700; --cy: 1310; --cw: 636;">
+                <details>
+                  <summary style="--x: 740; --y: 1338;"><img class="num" src="assets/pantry/n8.png" style="--w: 20;"><span class="name" style="--gap: 28; --w: 294;"><img src="assets/pantry/name8.png"></span></summary>
+                  <p style="--x: 788; --y: 1427;">FOLLOWING A SHORT STINT IN JORDAN IN THE EARLY ’90S,<br>MY MOTHER WOULD TALK ABOUT A JARRED PALESTINIAN<br>PASTE CALLED QIZHA. MADE WITH CRUSHED NIGELLA SEEDS,<br>HONEY AND OLIVE OIL, IT’S A REMEDY THE ELDERS SWEAR<br>BY, ONE SPOONFUL A DAY. WE LIKE TO MIX THEM IN DOUGH<br>OR USE AS A GARNISH FOR AN EARTHY KICK.</p>
+                </details>
+              </div>
+              <a class="credit" href="https://instagram.com/kkayliegraphy" target="_blank" rel="noopener">by kaylie leung/@kkayliegraphy</a>
+            </section>
+          </div>
+          <span class="count">Scroll ↓</span>
         </article>
       </li>
       <li class="item">
         <a class="trigger" href="#p76">What does memory taste like?</a>
         <article class="page" id="p76">
-          <div class="pair"><img src="pages/inside-a-korean-american-iraqi-australian-pantry/05.jpg" loading="lazy"><img src="pages/what-does-memory-taste-like/01.jpg" loading="lazy"></div>
-          <a class="prev" href="#p74"></a>
+          <div class="pair"><img src="pages/what-does-memory-taste-like/01.jpg" loading="lazy"><img src="pages/what-does-memory-taste-like/02.jpg" loading="lazy"></div>
+          <a class="prev" href="#p72"></a>
           <a class="next" href="#p78"></a>
-          <span class="count">01/04</span>
+          <span class="count">01–02/05</span>
         </article>
         <article class="page" id="p78">
-          <div class="pair"><img src="pages/what-does-memory-taste-like/02.jpg" loading="lazy"><img src="pages/what-does-memory-taste-like/03.jpg" loading="lazy"></div>
+          <div class="pair"><img src="pages/what-does-memory-taste-like/03.jpg" loading="lazy"><img src="pages/what-does-memory-taste-like/04.jpg" loading="lazy"></div>
           <a class="prev" href="#p76"></a>
           <a class="next" href="#p80"></a>
-          <span class="count">02–03/04</span>
+          <span class="count">03–04/05</span>
         </article>
       </li>
       <li class="item">
         <a class="trigger" href="#p80">How to make a fancy egg &amp; PEP sando</a>
         <article class="page" id="p80">
-          <div class="pair"><img src="pages/what-does-memory-taste-like/04.jpg" loading="lazy"><img src="pages/how-to-make-a-fancy-egg-and-pep-sando/01.jpg" loading="lazy"></div>
+          <div class="pair"><img src="pages/what-does-memory-taste-like/05.jpg" loading="lazy"><img src="pages/how-to-make-a-fancy-egg-and-pep-sando/01.jpg" loading="lazy"></div>
           <a class="prev" href="#p78"></a>
           <a class="next" href="#p82"></a>
           <span class="count">01/02</span>

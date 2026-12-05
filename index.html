@@ -1,119 +1,65 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>kaylie leung — directory</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <style>
-  
-            @font-face {
-                font-family: "Geist Mono";
-                src: url(GeistMono-VariableFont_wght\ copy.ttf);
-            }
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kaylie leung — core 1: interaction lab archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="ringing">
 
-            body {
-                background: black;
-                min-height: 100vh;
-                margin: 0;
-                padding: 64px 24px;
-                box-sizing: border-box;
-                display: grid;
-                place-items: center;
-            }
+<main class="stage">
+  <div class="phone">
+    <div class="body ink"></div>
 
-            .directory {
-                display: grid;
-                grid-template-columns: repeat(3, minmax(0, 360px));
-                gap: 32px;
-            }
+    <div class="dial">
+      <div class="layer plate">
+        <div class="paper"></div>
+        <div class="glow"></div>
+        <div class="ink"></div>
+      </div>
+      <div class="layer wheel">
+        <div class="paper"></div>
+        <div class="ink"></div>
+      </div>
+      <div class="layer stop">
+        <div class="paper"></div>
+        <div class="ink"></div>
+      </div>
+    </div>
+  </div>
 
-            .card {
-                position: relative;
-                aspect-ratio: 16 / 10;
-                border-radius: 24px;
-                overflow: hidden;
-                display: grid;
-                place-items: center;
-                color: white;
-                font-family: "Geist Mono", monospace;
-                font-size: 16px;
-                text-decoration: none;
-                transition: transform 0.25s ease;
-                isolation: isolate;
-            }
+  <div class="side">
+    <div class="intro">
+      <button class="mode" type="button" aria-label="switch light and dark mode">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.5A9 9 0 1 1 9.5 3.5a7.2 7.2 0 0 0 11 11z"/></svg>
+      </button>
+      <p class="lead">you've reached</p>
+      <p class="title accent">the core 1: interaction lab archive.</p>
+      <p class="how">operator's instructions: click &amp; hold a number, turn the dial clockwise to the stop, &amp; release to connect to a project.</p>
+    </div>
 
-            .card:hover {
-                transform: scale(1.05);
-            }
+    <div class="middle">
+      <div class="slot"></div>
+      <p class="brief"></p>
+    </div>
 
-            .card iframe {
-                position: absolute;
-                top: 0;
-                left: 0;
-                width: 400%;
-                height: 400%;
-                border: 0;
-                transform: scale(0.25);
-                transform-origin: top left;
-                pointer-events: none;
-                z-index: 0;
-            }
+    <p class="status" aria-live="polite"></p>
+  </div>
 
-            .card::before {
-                content: "";
-                position: absolute;
-                inset: 0;
-                background: rgba(0, 0, 0, 0.35);
-                backdrop-filter: blur(6px);
-                z-index: 1;
-                transition: backdrop-filter 0.25s ease, background 0.25s ease;
-            }
+  <div class="sign">
+    <p class="title accent">kaylie<br>leung</p>
+    <p>fall 2026</p>
+  </div>
 
-            .card:hover::before {
-                background: rgba(0, 0, 0, 0.2);
-                backdrop-filter: blur(3px);
-            }
+</main>
 
-            .card span {
-                position: relative;
-                z-index: 2;
-                padding: 8px 18px;
-                border: 1px solid white;
-                border-radius: 999px;
-            }
-        </style>
-    </head>
-    
-    <body>
-        <nav class="directory">
-            <a class="card" href="journal-walk/index.html">
-                <iframe src="journal-walk/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>journal a walk</span>
-            </a>
-            <a class="card" href="interview/index.html">
-                <iframe src="interview/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>interview</span>
-            </a>
-            <a class="card" href="recipe/index.html">
-                <iframe src="recipe/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>recipe</span>
-            </a>
-            <a class="card" href="visual-only/index.html">
-                <iframe src="visual-only/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>visual-only</span>
-            </a>
-            <a class="card" href="museum/index.html">
-                <iframe src="museum/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>museum recreation</span>
-            </a>
-            <a class="card" href="grid-recreation/index.html">
-                <iframe src="grid-recreation/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>grid recreation</span>
-            </a>
-            <a class="card" href="magazine-homepage/index.html">
-                <iframe src="magazine-homepage/index.html" tabindex="-1" loading="lazy"></iframe>
-                <span>magazine homepage</span>
-            </a>
-        </nav>
-    </body>
+<div class="preview">
+  <iframe title="project preview" tabindex="-1"></iframe>
+</div>
+
+<script src="corners.js"></script>
+<script src="script.js"></script>
+</body>
 </html>

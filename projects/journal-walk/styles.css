@@ -25,8 +25,8 @@ a {
 
 
 .icon {
-    width: 200px;
-    height: 200px;
+    width: 13.2275vw;
+    height: 13.2275vw;
     object-fit: cover;
     display: block;
     transition: transform 0.15s ease;
@@ -38,15 +38,15 @@ a {
 
 .photo-grid {
     position: absolute;
-    top: 20px;
-    bottom: 60px;
+    top: 1.3228vw;
+    bottom: 3.9683vw;
     left: 50%;
     transform: translateX(-50%);
     display: grid;
-    grid-template-columns: repeat(3, 200px);
+    grid-template-columns: repeat(3, 13.2275vw);
     grid-template-rows: repeat(3, 1fr);
-    row-gap: 16px;
-    column-gap: 20px;
+    row-gap: 1.0582vw;
+    column-gap: 1.3228vw;
     align-items: center;
     justify-items: center;
 }
@@ -57,44 +57,44 @@ a {
 
 .title {
     display: inline-block;
-    border: 2px solid white;
-    border-radius: 40px;
-    width: 180px;
-    height: 40px;
-    line-height: 38px;
+    border: 0.1323vw solid white;
+    border-radius: 2.6455vw;
+    width: 11.9048vw;
+    height: 2.6455vw;
+    line-height: 2.5132vw;
     color: white;
-    font-size: 20px;
+    font-size: 1.3228vw;
     font-family: 'AmericanTypewriter';
     white-space: nowrap;
     font-weight: bold;
 }
 
 .detail-title-block .title {
-    width: 260px;
+    width: 17.1958vw;
 }
 .title-date {
     color: white;
-    font-size: 11px;
+    font-size: 0.7275vw;
     font-family: 'GeistMono';
-    margin-top: 10px;
+    margin-top: 0.6614vw;
     white-space: nowrap;
 }
 
 .footer-label {
     position: fixed;
-    bottom: 20px;
+    bottom: 1.3228vw;
     color: white;
-    font-size: 14px;
+    font-size: 0.9259vw;
     font-family: 'AmericanTypewriter';
 }
 
 .footer-left {
-    left: 20px;
+    left: 1.3228vw;
 }
 
 .footer-right {
-    left: 20px;
-    bottom: 42px;
+    left: 1.3228vw;
+    bottom: 2.7778vw;
 }
 
 @keyframes blink {
@@ -104,51 +104,51 @@ a {
 
 .blink-caption {
     position: fixed;
-    bottom: 20px;
+    bottom: 1.3228vw;
     left: 50%;
     transform: translateX(-50%);
     color: white;
-    font-size: 12px;
+    font-size: 0.7937vw;
     font-family: 'GeistMono';
     white-space: nowrap;
     animation: blink 3s ease-in-out infinite;
 }
 
 .page {
-    width: 800px;
+    width: 52.9101vw;
 }
 
 .nav {
     display: inline-block;
     color: white;
     font-family: 'GeistMono';
-    font-size: 13px;
+    font-size: 0.8598vw;
     text-transform: uppercase;
     text-decoration: none;
     transition: transform 0.15s ease;
 }
 
 .nav-back:hover {
-    transform: translateX(-8px);
+    transform: translateX(-0.5291vw);
 }
 
 .nav-next:hover {
-    transform: translateX(8px);
+    transform: translateX(0.5291vw);
 }
 
 .detail-layout {
     display: grid;
-    grid-template-columns: 440px 340px;
-    grid-template-rows: auto 200px 220px auto;
-    column-gap: 20px;
-    row-gap: 20px;
+    grid-template-columns: 29.1005vw 22.4868vw;
+    grid-template-rows: auto 13.2275vw 14.5503vw auto;
+    column-gap: 1.3228vw;
+    row-gap: 1.3228vw;
 }
 
 .top-nav {
     grid-column: 1;
     grid-row: 1;
     align-self: start;
-    transform: translateX(-40px);
+    transform: translateX(-2.6455vw);
 }
 
 .detail-title-block {
@@ -165,18 +165,18 @@ a {
     object-fit: contain;
     display: block;
     background-color: black;
-    transform: translateX(-40px);
+    transform: translateX(-2.6455vw);
 }
 
 .description-box {
     grid-column: 2;
     grid-row: 2;
     height: 100%;
-    border: 2px solid white;
+    border: 0.1323vw solid white;
     color: white;
     font-family: 'GeistMono';
-    font-size: 13px;
-    padding: 20px;
+    font-size: 0.8598vw;
+    padding: 1.3228vw;
     box-sizing: border-box;
     overflow: hidden;
 }
@@ -185,7 +185,7 @@ a {
     grid-column: 2;
     grid-row: 3;
     display: flex;
-    gap: 20px;
+    gap: 1.3228vw;
 }
 
 .next-link {
@@ -196,28 +196,28 @@ a {
 
 .photo-wrap {
     position: relative;
-    width: 160px;
-    height: 220px;
+    width: 10.582vw;
+    height: 14.5503vw;
 }
 
 .photo {
-    width: 160px;
-    height: 220px;
+    width: 10.582vw;
+    height: 14.5503vw;
     object-fit: cover;
     display: block;
 }
 
 .photo-caption {
     position: absolute;
-    top: 12px;
+    top: 0.7937vw;
     left: 50%;
     transform: translateX(-50%);
     background-color: #0077FA;
     color: white;
     font-family: 'GeistMono';
-    font-size: 11px;
-    padding: 6px 14px;
-    border-radius: 20px;
+    font-size: 0.7275vw;
+    padding: 0.3968vw 0.9259vw;
+    border-radius: 1.3228vw;
     white-space: nowrap;
     opacity: 0;
     pointer-events: none;

@@ -82,11 +82,11 @@ body.homepage {
 
 .page {
     position: absolute;
-    left: calc(50% + 110px);
-    top: calc(50% - 60px);
+    left: calc(50% + 7.2751vw);
+    top: calc(50% - 3.9683vw);
     transform: translate(-50%, -50%);
-    width: 1512px;
-    height: 982px;
+    width: 100vw;
+    height: 64.9471vw;
     background: white;
 
 }
@@ -94,28 +94,28 @@ body.homepage {
 .word {
     position: absolute;
     color: black;
-    font-size: 96px;
+    font-size: 6.3492vw;
     font-family: 'ZT Formom';
     font-style: normal;
-    line-height: 134px;
+    line-height: 8.8624vw;
     z-index: 2;
 }
 
 .credit {
     position: absolute;
     color: #3F00ED;
-    font-size: 16px;
+    font-size: 1.0582vw;
     font-family: 'Azeret Mono';
-    line-height: 24px;
+    line-height: 1.5873vw;
     z-index: 3;
 }
 
 .icon-label {
     position: absolute;
     color: #000000;
-    font-size: 14px;
+    font-size: 0.9259vw;
     font-family: 'Azeret Mono';
-    line-height: 22px;
+    line-height: 1.455vw;
     z-index: 3;
 }
 
@@ -148,21 +148,21 @@ body.homepage {
 .banner {
     position: relative;
     width: 100%;
-    height: 1024px;
+    height: 67.7249vw;
     background: var(--accent);
     overflow: hidden;
 }
 
 .home-button {
     position: absolute;
-    left: 0; right: 0; top: 20px;
+    left: 0; right: 0; top: 1.3228vw;
     margin: 0 auto;
-    width: 128px; 
-    height: 84px;
+    width: 8.4656vw; 
+    height: 5.5556vw;
     text-align: center;
     font-family: 'ZT Formom';
-    font-size: 40px;
-    line-height: 54px;
+    font-size: 2.6455vw;
+    line-height: 3.5714vw;
     color: white;
     transform: scale(1);
     transition: transform 0.25s ease;
@@ -176,19 +176,19 @@ body.homepage {
 
 .banner-number {
     position: absolute;
-    left: 0px; top: var(--meta-top, 180px);
+    left: 0px; top: var(--meta-top, 11.9048vw);
     font-family: 'Azeret Mono';
-    font-size: 24px;
-    line-height: 36px;
+    font-size: 1.5873vw;
+    line-height: 2.381vw;
     color: white
 }
 
 .banner-who {
     position: absolute;
-    right: 0px; top: var(--meta-top, 180px);
+    right: 0px; top: var(--meta-top, 11.9048vw);
     font-family: 'Azeret Mono';
-    font-size: 24px;
-    line-height: 36px;
+    font-size: 1.5873vw;
+    line-height: 2.381vw;
     color: white
 }
 
@@ -230,24 +230,24 @@ body.homepage {
 }
 
 .headline .line {
-    font-size: var(--headline-size, 353px);
-    line-height: var(--headline-leading, 265px);
+    font-size: var(--headline-size, 23.3466vw);
+    line-height: var(--headline-leading, 17.5265vw);
     display: flex;
     white-space: nowrap;
     justify-content: space-between;
 }
 
 .interview-list {
-    width: 1304px;
-    margin: 100px auto 0;
-    max-width: calc(100% - 48px);
-    gap: 140px;
+    width: 86.2434vw;
+    margin: 6.6138vw auto 0;
+    max-width: calc(100% - 3.1746vw);
+    gap: 9.2593vw;
     display: flex;
     flex-direction: column;
 }
 
 .interview-block {
-    gap: 40px;
+    gap: 2.6455vw;
     align-items: center;
     display: flex;
     flex-direction: column;
@@ -255,8 +255,8 @@ body.homepage {
 
 .interview-number {
     font-family: 'Azeret Mono';
-    font-size: 24px;
-    line-height: 34px;
+    font-size: 1.5873vw;
+    line-height: 2.2487vw;
     color: black;
     position: absolute;
     left: 0; bottom: 100%;
@@ -266,8 +266,8 @@ body.homepage {
     text-align: center;
     font-family: 'ZT Formom';
     font-style: italic;
-    font-size: 56px;
-    line-height: 80px;
+    font-size: 3.7037vw;
+    line-height: 5.291vw;
     color: black;
     margin: 0;
 }
@@ -275,21 +275,21 @@ body.homepage {
 .question-wrap {
     position: relative;
     width: fit-content;
-    max-width: 1155px;
+    max-width: 76.3889vw;
 }
 
 .icon-photo {
-    width: var(--icon-w, 186px);
-    height: var(--icon-h, 113px);
+    width: var(--icon-w, 12.3016vw);
+    height: var(--icon-h, 7.4735vw);
     object-fit: cover;
     display: block;
 }
 
 .bubble-row {
     width: 100%;
-    max-width: 1155px;
+    max-width: 76.3889vw;
     display: flex;
-    gap: 14px;
+    gap: 0.9259vw;
     align-items: flex-start;
 }
 
@@ -299,9 +299,9 @@ body.homepage {
 
 .bubble-tail {
     position: absolute;
-    width: 67.5px;
-    height: 30px;
-    left: 2px; top: 38px;
+    width: 4.4643vw;
+    height: 1.9841vw;
+    left: 0.1323vw; top: 2.5132vw;
     background: var(--accent);
     clip-path: polygon(0 50%, 100% 0, 100% 100%);
     transition: background 0.2s ease;
@@ -312,13 +312,13 @@ body.homepage {
 }
 
 .bubble {
-    width: 123px;
+    width: 8.1349vw;
     padding: 0;
-    margin-left: 44px;
-    min-height: 109px;
+    margin-left: 2.9101vw;
+    min-height: 7.209vw;
     position: relative;
     font: inherit;
-    border-radius: 50px;
+    border-radius: 3.3069vw;
     background: var(--accent);
     color: white;
     align-items: center;
@@ -335,12 +335,12 @@ body.homepage {
 }
 
 .bubble-toggle:checked + .bubble {
-    width: 900px;
-    max-width: calc(100vw - 340px);
+    width: 59.5238vw;
+    max-width: calc(100vw - 22.4868vw);
     align-items: center;
     justify-content: center;
-    border-radius: 24px;
-    padding: 16px 20px;
+    border-radius: 1.5873vw;
+    padding: 1.0582vw 1.3228vw;
 }
 
 .bubble-toggle {
@@ -351,14 +351,14 @@ body.homepage {
 
 .dots {
     font-family: 'Azeret Mono';
-    font-size: 28px;
-    line-height: 40px;
+    font-size: 1.8519vw;
+    line-height: 2.6455vw;
     position: absolute;
     inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding-bottom: 12px;
+    padding-bottom: 0.7937vw;
 }
 
 .bubble-toggle:checked + .bubble .dots {
@@ -379,7 +379,7 @@ body.homepage {
 
 .answer-text {
     font-family: 'Azeret Mono';
-    font-size: 18px;
+    font-size: 1.1905vw;
     line-height: 1.5;
     margin: 0;
 }
@@ -391,25 +391,25 @@ body.homepage {
 
 .footer {
     text-align: center;
-    padding: 80px 24px 30px;
+    padding: 5.291vw 1.5873vw 1.9841vw;
 }
 
 .footer p {
     margin: 0;
     font-family: 'Azeret Mono';
-    font-size: 16px;
-    line-height: 16px;
+    font-size: 1.0582vw;
+    line-height: 1.0582vw;
     color: black;
 }
 
 .footer .person {
     font-family: 'ZT Formom';
-    font-size: 24px;
-    line-height: 36px;
+    font-size: 1.5873vw;
+    line-height: 2.381vw;
     color: var(--accent);
-    margin-left: 12px;
+    margin-left: 0.7937vw;
 }
 
 .footer .date {
-    margin-top: 6px;
+    margin-top: 0.3968vw;
 }

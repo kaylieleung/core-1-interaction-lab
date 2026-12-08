@@ -4,8 +4,8 @@
 }
 
 :root {
-    --dot: 3px;
-    --h: calc(100vh - 88px);
+    --dot: 0.1984vw;
+    --h: calc(100vh - 5.8201vw);
     --w: calc(var(--h) * 1055 / 960);
 }
 
@@ -22,38 +22,38 @@ aside {
     left: 0;
     background: white;
     color: black;
-    width: 240px;
-    padding: 24px;
+    width: 15.873vw;
+    padding: 1.5873vw;
     box-sizing: border-box;
     position: fixed;
     display: flex;
     border-right: 1px solid black;
     flex-direction: column;
     justify-content: space-between;
-    font-size: 12px;
+    font-size: 0.7937vw;
 }
 
 h1 {
     margin: 0;
-    font-size: 24px;
-    line-height: 20px;
+    font-size: 1.5873vw;
+    line-height: 1.3228vw;
     color: #5e6ee5;
 }
 
 aside img {
     width: 100%;
     display: block;
-    margin-top: 8px;
+    margin-top: 0.5291vw;
 }
 
 main {
-    margin-left: 240px;
-    padding: 56px 0 32px;
+    margin-left: 15.873vw;
+    padding: 3.7037vw 0 2.1164vw;
 }
 
 .sheet {
     position: sticky;
-    top: 56px;
+    top: 3.7037vw;
     width: var(--w);
     height: var(--h);
     margin: 0 auto;
@@ -127,8 +127,8 @@ main {
     left: var(--x);
     translate: calc(var(--x) * -1) 0;
     margin: 0;
-    padding-bottom: 6px;
-    font-size: 11px;
+    padding-bottom: 0.3968vw;
+    font-size: 0.7275vw;
     z-index: 1;
     color: var(--ink);
 }

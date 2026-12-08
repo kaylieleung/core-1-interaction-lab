@@ -14,7 +14,7 @@ a {
 }
 
 :root {
-  --h: 100px;
+  --h: 6.6138vw;
   --dur: 2.6s;
   --ease: cubic-bezier(.4, 0, .2, 1);
 }
@@ -28,9 +28,9 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 14px;
-  min-height: calc(100vh - 100px);
-  padding: 50px 0;
+  gap: 0.9259vw;
+  min-height: calc(100vh - 6.6138vw);
+  padding: 3.3069vw 0;
 }
 
 .row {
@@ -82,7 +82,7 @@ body {
   inset: 0;
   z-index: 5;
   background: rgba(255, 255, 255, .58);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(1.0582vw);
   opacity: 0;
   visibility: hidden;
   transition: opacity .45s ease, visibility 0s linear .45s;
@@ -122,7 +122,7 @@ body:has(.detail:target) .veil {
 
 .big img {
   height: var(--s);
-  max-width: calc(100vw - 160px);
+  max-width: calc(100vw - 10.582vw);
   object-fit: contain;
 }
 
@@ -131,7 +131,7 @@ body:has(.detail:target) .veil {
   top: 0;
   bottom: 0;
   z-index: 2;
-  width: 150px;
+  width: 9.9206vw;
 }
 
 .prev {
@@ -145,9 +145,9 @@ body:has(.detail:target) .veil {
 }
 
 .caption {
-  margin: 25px 0 0;
+  margin: 1.6534vw 0 0;
   font-family: "Averia Libre";
-  font-size: 12px;
+  font-size: 0.7937vw;
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #000;

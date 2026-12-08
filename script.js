@@ -347,3 +347,31 @@ addEventListener("pageshow", function () {
 });
 root.style.setProperty("--accent", palette[0]);
 fit();
+
+const callScreen = document.querySelector(".call-screen");
+const lines = document.querySelectorAll(".caller-text .line");
+
+function type(el, words, start) {
+  words.split("").forEach(function (ch, i) {
+    setTimeout(function () {
+      el.textContent += ch;
+    }, start + i * 70);
+  });
+  return start + words.length * 70;
+}
+
+const typed = type(lines[0], "fall 2026 is calling", 3900);
+const prompted = type(lines[1], "answer the phone?", typed + 700);
+
+setTimeout(function () {
+  callScreen.classList.add("ready");
+}, prompted);
+
+function pickUp() {
+  if (!callScreen.classList.contains("ready")) return;
+  callScreen.classList.add("answered");
+  answer();
+}
+
+document.querySelector(".caller").addEventListener("click", pickUp);
+document.querySelector(".caller-text").addEventListener("click", pickUp);

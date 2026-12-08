@@ -56,8 +56,8 @@ a {
 /* full site dimensions/settings */
 
 .site {
-    width: 1512px;
-    height: 945px;
+    width: 100vw;
+    height: 100vh;
     position: relative;
     overflow: hidden;
     margin: 0 auto;
@@ -69,7 +69,7 @@ a {
 /* scrollable content area */
 
 .content {
-    width: 1050px;
+    width: 69.4444vw;
     height: 100%;
     position: absolute;
     overflow-y: auto;
@@ -85,37 +85,37 @@ a {
 }
 
 .section--title {
-    height: 1131px; 
+    height: 74.8016vw; 
     --accent:var(--yellow);
     view-timeline: --t-title;
 }
 
 .section--tools {
-    height: 1384px; 
+    height: 91.5344vw; 
     --accent:var(--green);
     view-timeline: --t-tools;
 }
 
 .section--collect {
-    height: 2042px; 
+    height: 135.0529vw; 
     --accent:var(--purple);
     view-timeline: --t-collect;
 }
 
 .section--cut {
-    height: 2258px; 
+    height: 149.3386vw; 
     --accent:var(--pink);
     view-timeline: --t-cut;
 }
 
 .section--collage {
-    height: 2309px; 
+    height: 152.7116vw; 
     --accent:var(--red);
     view-timeline: --t-collage;
 }
 
 .section--results {
-    height: 1670px; 
+    height: 110.4497vw; 
     --accent:var(--orange);
     view-timeline: --t-results;
 }
@@ -124,20 +124,20 @@ a {
 
 .title-box {
     background: var(--yellow);
-    width: 920px;
-    height: 400px;
-    left: 50px;
-    top: 170px;
-    border-radius: 40px;
+    width: 60.8466vw;
+    height: 26.455vw;
+    left: 3.3069vw;
+    top: 11.2434vw;
+    border-radius: 2.6455vw;
     position: absolute;
 }
 
 .title-text {
     color: var(--red);
     font-family: "rafaella";
-    font-size: 150px;
-    line-height: 135px;
-    top: 90px;
+    font-size: 9.9206vw;
+    line-height: 8.9286vw;
+    top: 5.9524vw;
     left: 0;
     right: 0;
     position: absolute;
@@ -151,22 +151,22 @@ a {
     height: 100%;
     position: absolute;
     display: grid;
-    grid-template-columns: repeat(20, 46px);
+    grid-template-columns: repeat(20, 3.0423vw);
     overflow: hidden;
-    border-radius: 40px;
+    border-radius: 2.6455vw;
     cursor: url("click-cursor.svg") 10 10, pointer;
 }
 
 .punch-grid input {
     appearance: none;
-    width: 46px;
-    height: 50px;
+    width: 3.0423vw;
+    height: 3.3069vw;
     margin: 0;
     cursor: inherit;
 }
 
 .punch-grid input:checked {
-    background: radial-gradient(circle, var(--darkbrown) 23px, transparent 23.5px);
+    background: radial-gradient(circle, var(--darkbrown) 1.5212vw, transparent 1.5542vw);
     pointer-events: none;
     animation: punch 0.15s ease-out;
 }
@@ -180,14 +180,14 @@ a {
 
 .pill {
     color: var(--accent);
-    height: 80px;
-    font-size: 32px;
+    height: 5.291vw;
+    font-size: 2.1164vw;
     align-items: center;
     justify-content: center;
     position: absolute;
     display: flex;
-    border: 5px solid var(--accent);
-    border-radius: 40px;
+    border: 0.3307vw solid var(--accent);
+    border-radius: 2.6455vw;
 }
 
 .pill--fill {
@@ -196,17 +196,17 @@ a {
 }
 
 .pill--circle {
-    width: 80px;
-    height: 80px;
+    width: 5.291vw;
+    height: 5.291vw;
 }
 
 .pill--tarrow {
-    font-size: 48px;
+    font-size: 3.1746vw;
     transition: translate 0.2s;
 }
 
 .pill--tarrow:hover {
-    translate: 0 10px;
+    translate: 0 0.6614vw;
 }
 
 /* content elements */
@@ -214,35 +214,35 @@ a {
 .section-intro {
     background: var(--accent);
     color: var(--darkbrown);
-    font-size: 32px;
-    width: 920px;
-    height: 80px;
-    top: 50px;
-    left: 50px;
+    font-size: 2.1164vw;
+    width: 60.8466vw;
+    height: 5.291vw;
+    top: 3.3069vw;
+    left: 3.3069vw;
     position: absolute;
-    padding: 0 40px;
+    padding: 0 2.6455vw;
     align-items: center;
     justify-content: space-between;
     display: flex;
-    border-radius: 40px;
+    border-radius: 2.6455vw;
 }
 
 .section-main {
     background: var(--accent);
-    width: 920px;
-    height: 202px;
-    left: 50px;
-    top: 170px;
+    width: 60.8466vw;
+    height: 13.3598vw;
+    left: 3.3069vw;
+    top: 11.2434vw;
     position: absolute;
-    border-radius: 40px;
+    border-radius: 2.6455vw;
 }
 
 .section-title {
     color: var(--yellow);
     font-family: "rafaella";
-    font-size: 120px;
-    right: 30px;
-    bottom: -60px;
+    font-size: 7.9365vw;
+    right: 1.9841vw;
+    bottom: -3.9683vw;
     position: absolute;
     transform-origin: center;
     transition: scale 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -251,30 +251,30 @@ a {
 .section-subtitle {
     color: var(--yellow);
     font-family: "Satoshi";
-    font-size: 32px;
+    font-size: 2.1164vw;
     font-weight: 700;
     font-style: normal;
-    top: 30px;
-    right: 30px;
+    top: 1.9841vw;
+    right: 1.9841vw;
     position: absolute;
 }
 
 .instruction {
     color: var(--accent);
-    font-size: 56px;
-    width: 840px;
-    left: 130px;
+    font-size: 3.7037vw;
+    width: 55.5556vw;
+    left: 8.5979vw;
     position: absolute;
 }
 
 .instruction-number {
     color: var(--darkbrown);
     background: var(--accent);
-    font-size: 36px;
-    width: 60px;
-    height: 60px;
-    left: -80px;
-    top: 7px;
+    font-size: 2.381vw;
+    width: 3.9683vw;
+    height: 3.9683vw;
+    left: -5.291vw;
+    top: 0.463vw;
     position: absolute;
     align-items: center;
     justify-content: center;
@@ -292,19 +292,19 @@ a {
 }
 
 .example {
-    width: 777px;
-    height: 177px;
-    left: 120px;
+    width: 51.3889vw;
+    height: 11.7063vw;
+    left: 7.9365vw;
     position: absolute;
 }
 
 .example-title {
     color: var(--yellow);
     font-family: "rafaella";
-    font-size: 120px;
+    font-size: 7.9365vw;
     left: 0;
     right: 0;
-    bottom: -53px;
+    bottom: -3.5053vw;
     position: absolute;
     text-align: center;
     transform-origin: center;
@@ -313,15 +313,15 @@ a {
 
 .example-subtitle {
     color: var(--yellow);
-    font-size: 32px;
-    left: 275px;
-    top: 123px;
+    font-size: 2.1164vw;
+    left: 18.1878vw;
+    top: 8.1349vw;
     position: absolute;
 }
 
 .photo {
     background: var(--lightbrown);
-    border-radius: 40px;
+    border-radius: 2.6455vw;
     position: absolute;
     overflow: hidden;
 }
@@ -336,13 +336,13 @@ a {
 .photo-caption {
     background: var(--accent);
     color: var(--darkbrown);
-    font-size: 24px;
-    padding: 8px 20px;
-    top: 20px;
+    font-size: 1.5873vw;
+    padding: 0.5291vw 1.3228vw;
+    top: 1.3228vw;
     left: 50%;
     translate: -50% 0;
     position: absolute;
-    border-radius: 40px;
+    border-radius: 2.6455vw;
     white-space: nowrap;
     opacity: 0;
     pointer-events: none;
@@ -354,23 +354,23 @@ a {
 }
 
 .photo--267 {
-    width: 267px;
-    height: 267px;
+    width: 17.6587vw;
+    height: 17.6587vw;
 }
 
 .photo--281 {
-    width: 281px;
-    height: 281px;
+    width: 18.5847vw;
+    height: 18.5847vw;
 }
 
 .photo--388 {
-    width: 388px;
-    height: 388px;
+    width: 25.6614vw;
+    height: 25.6614vw;
 }
 
 .photo--404 {
-    width: 404px;
-    height: 404px;
+    width: 26.7196vw;
+    height: 26.7196vw;
 }
 
 /* rafaella titles grow on hover */
@@ -385,8 +385,8 @@ a {
 
 .trash-label {
     color: var(--accent);
-    font-size: 32px;
-    height: 48px;
+    font-size: 2.1164vw;
+    height: 3.1746vw;
     align-items: center;
     position: absolute;
     display: flex;
@@ -398,7 +398,7 @@ a {
 
 .lines {
     background: var(--purple);
-    height: 5px;
+    height: 0.3307vw;
     position: absolute;
     transform-origin: left;
     pointer-events: none;
@@ -408,9 +408,9 @@ a {
 
 .example-number {
     color: var(--yellow);
-    font-size: 32px;
-    height: 54px;
-    left: 80px;
+    font-size: 2.1164vw;
+    height: 3.5714vw;
+    left: 5.291vw;
     align-items: center;
     position: absolute;
     display: flex;
@@ -419,23 +419,23 @@ a {
 .person {
     color: var(--yellow);
     font-family: "rafaella";
-    font-size: 120px;
-    width: 777px;
-    height: 151px;
-    left: 163px;
+    font-size: 7.9365vw;
+    width: 51.3889vw;
+    height: 9.9868vw;
+    left: 10.7804vw;
     align-items: flex-end;
     justify-content: flex-end;
     position: absolute;
     display: flex;
-    translate: 0 53px;
+    translate: 0 3.5053vw;
     transform-origin: center;
     transition: scale 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .step-label {
     color: var(--accent);
-    font-size: 32px;
-    width: 267px;
+    font-size: 2.1164vw;
+    width: 17.6587vw;
     text-align: center;
     position: absolute;
 }
@@ -443,9 +443,9 @@ a {
 /* static menu */
 
 .menu {
-    width: 462px;
+    width: 30.5556vw;
     height: 100%;
-    left: 1050px;
+    left: 69.4444vw;
     position: absolute;
 }
 
@@ -453,52 +453,52 @@ a {
     color: var(--yellow);
     background: var(--btn);
     font-family: "rafaella";
-    width: 350px;
-    left: 56px;
-    border-radius: 40px;
+    width: 23.1481vw;
+    left: 3.7037vw;
+    border-radius: 2.6455vw;
     position: absolute;
 }
 
 .menu-button--title { 
-    top: 50px;  
-    height: 126px; 
+    top: 3.3069vw;  
+    height: 8.3333vw; 
     --btn: var(--yellow); 
     color: var(--red);
 }
 
 .menu-button--tools { 
-    top: 176px; 
-    height: 144px; 
+    top: 11.6402vw; 
+    height: 9.5238vw; 
     --btn: var(--green); 
 }
 
 .menu-button--collect { 
-    top: 320px; 
-    height: 144px; 
+    top: 21.164vw; 
+    height: 9.5238vw; 
     --btn: var(--purple); 
 }
 
 .menu-button--cut { 
-    top: 464px; 
-    height: 144px; 
+    top: 30.6878vw; 
+    height: 9.5238vw; 
     --btn: var(--pink); 
 }
 
 .menu-button--collage {
-    top: 608px; 
-    height: 144px; 
+    top: 40.2116vw; 
+    height: 9.5238vw; 
     --btn: var(--red); 
 }
 
 .menu-button--results { 
-    top: 752px; 
-    height: 144px; 
+    top: 49.7354vw; 
+    height: 9.5238vw; 
     --btn: var(--orange); 
 }
 
 .menu-title {
-    font-size: 96px;
-    top: -48px;
+    font-size: 6.3492vw;
+    top: -3.1746vw;
     left: 0;
     right: 0;
     text-align: center;
@@ -506,42 +506,42 @@ a {
 }
 
 .menu-name {
-    font-size: 48px;
-    top: 48px;
-    right: 33px;
+    font-size: 3.1746vw;
+    top: 3.1746vw;
+    right: 2.1825vw;
     position: absolute;
 }
 
 .menu-number {
-    font-size: 32px;
-    top: 12px;
-    left: 32px;
+    font-size: 2.1164vw;
+    top: 0.7937vw;
+    left: 2.1164vw;
     position: absolute;
 }
 
 .menu-button:hover {
     color: var(--btn);
     background: transparent;
-    box-shadow: inset 0 0 0 5px var(--btn);
+    box-shadow: inset 0 0 0 0.3307vw var(--btn);
 }
 
 /* scroll animation/interaction */
 
 .scroll-road {
     background: var(--lightbrown);
-    width: 30px;
-    height: 846px;
-    top: 50px;
-    left: 1020px;
-    border-radius: 40px;
+    width: 1.9841vw;
+    height: 55.9524vw;
+    top: 3.3069vw;
+    left: 67.4603vw;
+    border-radius: 2.6455vw;
     position: absolute;
     pointer-events: none;
 }
 
 .scroll-ball {
     background: var(--yellow);
-    width: 30px;
-    height: 30px;
+    width: 1.9841vw;
+    height: 1.9841vw;
     border-radius: 50%;
     position: absolute;
 
@@ -560,67 +560,67 @@ a {
     }
 
     to {
-        translate: 0 126px;
+        translate: 0 8.3333vw;
         background: var(--yellow);
     }
 }
 
 @keyframes ball-tools {
     from {
-        translate: 0 126px;
+        translate: 0 8.3333vw;
         background: var(--green);
     }
 
     to {
-        translate: 0 270px;
+        translate: 0 17.8571vw;
         background: var(--green);
     }
 }
 
 @keyframes ball-collect {
     from {
-        translate: 0 270px;
+        translate: 0 17.8571vw;
         background: var(--purple);
     }
 
     to {
-        translate: 0 414px;
+        translate: 0 27.381vw;
         background: var(--purple);
     }
 }
 
 @keyframes ball-cut {
     from {
-        translate: 0 414px;
+        translate: 0 27.381vw;
         background: var(--pink);
     }
 
     to {
-        translate: 0 558px;
+        translate: 0 36.9048vw;
         background: var(--pink);
     }
 }
 
 @keyframes ball-collage {
     from {
-        translate: 0 558px;
+        translate: 0 36.9048vw;
         background: var(--red);
     }
 
     to {
-        translate: 0 702px;
+        translate: 0 46.4286vw;
         background: var(--red);
     }
 }
 
 @keyframes ball-results {
     from {
-        translate: 0 702px;
+        translate: 0 46.4286vw;
         background: var(--orange);
     }
 
     to {
-        translate: 0 816px;
+        translate: 0 53.9683vw;
         background: var(--orange);
     }
 }

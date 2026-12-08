@@ -9,8 +9,8 @@ body {
   flex-direction: column;
   color: #434343;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 10px;
-  line-height: 12px;
+  font-size: 0.6944vw;
+  line-height: 0.8333vw;
   font-weight: 700;
 }
 
@@ -19,7 +19,7 @@ h2,
 h3,
 p {
   margin: 0;
-  font-size: 10px;
+  font-size: 0.6944vw;
 }
 
 h1,
@@ -45,8 +45,8 @@ video {
 
 .link {
   display: inline-flex;
-  padding: 2px 4px 1px;
-  margin: -2px 4px -1px -4px;
+  padding: 0.1389vw 0.2778vw 1px;
+  margin: -0.1389vw 0.2778vw -1px -0.2778vw;
 }
 
 .link:hover {
@@ -54,7 +54,7 @@ video {
 }
 
 .site-header {
-  padding: 8px 1.11vw 0;
+  padding: 0.5556vw 1.11vw 0;
   display: grid;
   grid-template-columns: 11.25vw 35.97vw 23.61vw 23.61vw;
   column-gap: 1.11vw;
@@ -65,11 +65,11 @@ video {
 }
 
 .home {
-  padding-top: 88px;
+  padding-top: 6.1111vw;
 }
 
 .home-nav {
-  padding: 8px 1.11vw 15px;
+  padding: 0.5556vw 1.11vw 1.0417vw;
   display: flex;
   justify-content: space-between;
 }
@@ -79,12 +79,12 @@ video {
 }
 
 .views-divider {
-  padding-right: 4px;
+  padding-right: 0.2778vw;
 }
 
 .folder-btn {
-  margin-left: 4px;
-  margin-right: -4px;
+  margin-left: 0.2778vw;
+  margin-right: -0.2778vw;
 }
 
 .view-input {
@@ -115,13 +115,13 @@ video {
 .tile {
   width: 12.36vw;
   height: 19.1vw;
-  padding: 8px 0.555vw;
+  padding: 0.5556vw 0.555vw;
   border-bottom: 1px solid #707070;
 }
 
 .tile-index,
 .tile-media-index {
-  margin-bottom: 4px;
+  margin-bottom: 0.2778vw;
 }
 
 .tile-info {
@@ -214,7 +214,7 @@ video {
 }
 
 .index-row {
-  padding: 8px 0;
+  padding: 0.5556vw 0;
   border-bottom: 1px solid #707070;
 }
 
@@ -227,7 +227,7 @@ video {
   display: grid;
   grid-template-columns: 11.25vw 19.49vw 15.37vw 23.61vw auto;
   column-gap: 1.11vw;
-  min-height: 48px;
+  min-height: 3.3333vw;
   cursor: pointer;
 }
 
@@ -236,7 +236,7 @@ video {
 }
 
 .index-media {
-  padding-top: 24px;
+  padding-top: 1.6667vw;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 7.13vw;
@@ -248,9 +248,9 @@ video {
 
 .site-footer {
   margin-top: auto;
-  padding: 40px 1.11vw 16px;
+  padding: 2.7778vw 1.11vw 1.1111vw;
   display: grid;
-  row-gap: 200px;
+  row-gap: 13.8889vw;
 }
 
 .footer-content {
@@ -261,7 +261,7 @@ video {
 
 .footer-contact {
   display: grid;
-  row-gap: 16px;
+  row-gap: 1.1111vw;
 }
 
 .footer-bottom {
@@ -277,13 +277,13 @@ video {
 }
 
 .newsletter-desc {
-  margin: 4px 0 8px;
+  margin: 0.2778vw 0 0.5556vw;
 }
 
 .newsletter-form {
   display: grid;
   grid-template-columns: 1fr auto;
-  column-gap: 12px;
+  column-gap: 0.8333vw;
   align-items: center;
 }
 
@@ -301,7 +301,7 @@ video {
 }
 
 .newsletter-form button {
-  padding: 4px;
+  padding: 0.2778vw;
   cursor: pointer;
 }
 

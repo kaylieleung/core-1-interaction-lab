@@ -60,6 +60,7 @@ body {
 .stage {
   position: fixed;
   inset: 0;
+  transition: opacity 1.6s ease 0.5s;
   display: grid;
   grid-template-columns: repeat(8, 1fr);
   grid-template-rows: repeat(5, 1fr);
@@ -415,6 +416,10 @@ body {
   animation: ring 2.4s infinite;
 }
 
+.waiting .stage {
+  opacity: 0;
+}
+
 .call-screen {
   position: fixed;
   inset: 0;
@@ -425,16 +430,83 @@ body {
   justify-content: center;
   gap: 14px;
   background: var(--paper);
-  transition: opacity 0.9s ease, visibility 0.9s;
+  color: var(--text);
+  transition: background 0s 0.75s, visibility 0s 0.75s;
 }
 
 .call-screen.answered {
-  opacity: 0;
+  background: transparent;
   visibility: hidden;
 }
 
+.call-screen > * {
+  transition: opacity 0.25s;
+}
+
+.call-screen.answered > * {
+  opacity: 0;
+}
+
+.dissolve {
+  position: fixed;
+  inset: 0;
+  z-index: 101;
+  overflow: hidden;
+  filter: blur(3px);
+  pointer-events: none;
+}
+
+.fleck {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  translate: -50% -50%;
+  animation: fleck-in 0.22s var(--in) both, fleck-out 0.6s var(--out) forwards;
+}
+
+@keyframes fleck-in {
+  from {
+    scale: 0;
+  }
+  to {
+    scale: 1;
+  }
+}
+
+@keyframes fleck-out {
+  from {
+    opacity: 1;
+    scale: 1;
+  }
+  to {
+    opacity: 0;
+    scale: 0.5;
+  }
+}
+
+.fleck i {
+  position: absolute;
+  inset: 0;
+}
+
+.fleck.circle i {
+  border-radius: 50%;
+}
+
+.fleck.triangle i {
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.fleck.diamond i {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+.fleck.star i {
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
 .caller {
-  width: 34px;
+  width: 46px;
   aspect-ratio: 736 / 533;
   padding: 0;
   border: 0;
@@ -447,7 +519,7 @@ body {
 
 .caller-text {
   min-height: 2.8em;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.4;
   text-align: center;
 }

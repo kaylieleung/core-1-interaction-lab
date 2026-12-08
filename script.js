@@ -360,15 +360,40 @@ function type(el, words, start) {
   return start + words.length * 70;
 }
 
-const typed = type(lines[0], "fall 2026 is calling", 3900);
+const typed = type(lines[0], "fall 2026 is calling", 2600);
 const prompted = type(lines[1], "answer the phone?", typed + 700);
 
 setTimeout(function () {
   callScreen.classList.add("ready");
 }, prompted);
 
+function dissolve() {
+  const cover = document.createElement("div");
+  cover.className = "dissolve";
+  for (let y = 0; y < innerHeight + 20; y += 20) {
+    for (let x = 0; x < innerWidth + 20; x += 20) {
+      const bit = document.createElement("span");
+      bit.className = "fleck " + shapes[Math.floor(Math.random() * shapes.length)];
+      bit.style.left = x + Math.random() * 8 + "px";
+      bit.style.top = y + Math.random() * 8 + "px";
+      const far = Math.hypot(x - innerWidth / 2, y - innerHeight / 2) / Math.hypot(innerWidth / 2, innerHeight / 2);
+      bit.style.setProperty("--in", far * 0.6 + Math.random() * 0.12 + "s");
+      bit.style.setProperty("--out", 0.8 + far * 1.1 + Math.random() * 0.5 + "s");
+      bit.innerHTML = "<i></i>";
+      bit.firstChild.style.background = palette[Math.floor(Math.random() * palette.length)];
+      cover.appendChild(bit);
+    }
+  }
+  document.body.appendChild(cover);
+  setTimeout(function () {
+    cover.remove();
+  }, 3200);
+}
+
 function pickUp() {
   if (!callScreen.classList.contains("ready")) return;
+  dissolve();
+  document.body.classList.remove("waiting");
   callScreen.classList.add("answered");
   answer();
 }

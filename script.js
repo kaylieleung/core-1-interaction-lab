@@ -367,27 +367,106 @@ setTimeout(function () {
   callScreen.classList.add("ready");
 }, prompted);
 
+function sprite(shape, color, size, ratio) {
+  const pad = 10;
+  const c = document.createElement("canvas");
+  c.width = (size + pad * 2) * ratio;
+  c.height = (size + pad * 2) * ratio;
+  const ctx = c.getContext("2d");
+  ctx.scale(ratio, ratio);
+  ctx.translate(pad - 1000, pad);
+  ctx.shadowColor = color;
+  ctx.shadowBlur = 6 * ratio;
+  ctx.shadowOffsetX = 1000 * ratio;
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  const s = size;
+  if (shape === "circle") {
+    ctx.arc(s / 2, s / 2, s / 2, 0, Math.PI * 2);
+  } else if (shape === "square") {
+    ctx.rect(0, 0, s, s);
+  } else if (shape === "triangle") {
+    ctx.moveTo(s / 2, 0);
+    ctx.lineTo(s, s);
+    ctx.lineTo(0, s);
+  } else if (shape === "diamond") {
+    ctx.moveTo(s / 2, 0);
+    ctx.lineTo(s, s / 2);
+    ctx.lineTo(s / 2, s);
+    ctx.lineTo(0, s / 2);
+  } else {
+    const star = [[50, 0], [61, 35], [98, 35], [68, 57], [79, 91], [50, 70], [21, 91], [32, 57], [2, 35], [39, 35]];
+    star.forEach(function (p, i) {
+      if (i === 0) {
+        ctx.moveTo(p[0] * s / 100, p[1] * s / 100);
+      } else {
+        ctx.lineTo(p[0] * s / 100, p[1] * s / 100);
+      }
+    });
+  }
+  ctx.closePath();
+  ctx.fill();
+  return c;
+}
+
 function dissolve() {
-  const cover = document.createElement("div");
-  cover.className = "dissolve";
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  const size = 24;
+  const box = size + 20;
+  const canvas = document.createElement("canvas");
+  canvas.className = "dissolve";
+  canvas.width = innerWidth * ratio;
+  canvas.height = innerHeight * ratio;
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+  ctx.scale(ratio, ratio);
+
+  const sprites = [];
+  shapes.forEach(function (shape) {
+    palette.forEach(function (color) {
+      sprites.push(sprite(shape, color, size, ratio));
+    });
+  });
+
+  const bits = [];
+  const reach = Math.hypot(innerWidth / 2, innerHeight / 2);
   for (let y = 0; y < innerHeight + 20; y += 20) {
     for (let x = 0; x < innerWidth + 20; x += 20) {
-      const bit = document.createElement("span");
-      bit.className = "fleck " + shapes[Math.floor(Math.random() * shapes.length)];
-      bit.style.left = x + Math.random() * 8 + "px";
-      bit.style.top = y + Math.random() * 8 + "px";
-      const far = Math.hypot(x - innerWidth / 2, y - innerHeight / 2) / Math.hypot(innerWidth / 2, innerHeight / 2);
-      bit.style.setProperty("--in", far * 0.6 + Math.random() * 0.12 + "s");
-      bit.style.setProperty("--out", 0.8 + far * 1.1 + Math.random() * 0.5 + "s");
-      bit.innerHTML = "<i></i>";
-      bit.firstChild.style.background = palette[Math.floor(Math.random() * palette.length)];
-      cover.appendChild(bit);
+      const far = Math.hypot(x - innerWidth / 2, y - innerHeight / 2) / reach;
+      bits.push({
+        x: x + Math.random() * 8,
+        y: y + Math.random() * 8,
+        img: sprites[Math.floor(Math.random() * sprites.length)],
+        grow: far * 0.6 + Math.random() * 0.12,
+        fade: 0.8 + far * 1.1 + Math.random() * 0.5
+      });
     }
   }
-  document.body.appendChild(cover);
-  setTimeout(function () {
-    cover.remove();
-  }, 3200);
+
+  const start = performance.now();
+  function frame(now) {
+    const t = (now - start) / 1000;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    bits.forEach(function (b) {
+      if (t < b.grow) return;
+      let scale = Math.min(1, (t - b.grow) / 0.22);
+      let alpha = 1;
+      if (t > b.fade) {
+        alpha = 1 - (t - b.fade) / 0.6;
+        if (alpha <= 0) return;
+        scale = scale * (0.5 + alpha * 0.5);
+      }
+      const w = box * scale;
+      ctx.globalAlpha = alpha;
+      ctx.drawImage(b.img, b.x - w / 2, b.y - w / 2, w, w);
+    });
+    if (t < 3.1) {
+      requestAnimationFrame(frame);
+    } else {
+      canvas.remove();
+    }
+  }
+  requestAnimationFrame(frame);
 }
 
 function pickUp() {
